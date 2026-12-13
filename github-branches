@@ -1,0 +1,7 @@
+$ git branch -avv
+* bug-fix-revert                f7a1e6f Revert "Fix typo in README.md"
+  bug-fix-typo                  a084174 Fix typo in README.md
+  main                          a084174 [origin/main: ahead 1] Fix typo in README.md
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert f7a1e6f Revert "Fix typo in README.md"
+  remotes/origin/main           ef45aab Create forked-repo
